@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>布好玩玩偶 - 首頁</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <!-- 全站共用導覽列 -->
+  <header class="site-header">
+    <div class="awning"></div>
+    <nav class="navbar">
+      <a href="index.html" class="brand">🎪 布好玩玩偶</a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-btn active">首頁</a>
+        <a href="bear.html" class="nav-btn">小熊攤</a>
+        <a href="bunny.html" class="nav-btn">小兔攤</a>
+        <a href="dog.html" class="nav-btn">小狗攤</a>
+        <a href="cart.html" class="nav-btn cart-btn">
+          🛒 購物車 <span id="nav-cart-count" class="cart-badge">0</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero-card">
+      <h1>歡迎來到「布好玩玩偶」遊樂場小攤！</h1>
+      <p class="hero-subtitle">
+        郊遊逛累了嗎？這裡有超軟萌的小熊、小兔、小狗布偶，等你把它們帶回家！
+      </p>
+      <div class="intro-steps">
+        <div class="step-box">
+          <div class="step-emoji">1️⃣</div>
+          <h3>挑選攤位</h3>
+          <p>從上方或下方選擇「小熊」、「小兔」或「小狗」攤位。</p>
+        </div>
+        <div class="step-box">
+          <div class="step-emoji">2️⃣</div>
+          <h3>點選帶回家</h3>
+          <p>按下選購後，玩偶會掉進進場的購物車，貨架會放上「已售清」立牌。</p>
+        </div>
+        <div class="step-box">
+          <div class="step-emoji">3️⃣</div>
+          <h3>隨時反悔放回</h3>
+          <p>在購物車頁可以取消購買，玩偶就會乖乖回到原本的貨架上喔！</p>
+        </div>
+      </div>
+
+      <div class="booth-entry-grid">
+        <a href="bear.html" class="booth-entry bear-theme">
+          <span class="booth-icon">🧸</span>
+          <strong>前往小熊攤</strong>
+        </a>
+        <a href="bunny.html" class="booth-entry bunny-theme">
+          <span class="booth-icon">🐰</span>
+          <strong>前往小兔攤</strong>
+        </a>
+        <a href="dog.html" class="booth-entry dog-theme">
+          <span class="booth-icon">🐶</span>
+          <strong>前往小狗攤</strong>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 布好玩玩偶 遊樂場限定小攤</p>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart-storage.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

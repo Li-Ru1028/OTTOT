@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小熊攤 - 布好玩玩偶</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="shop" data-category="bear">
+  <header class="site-header">
+    <div class="awning"></div>
+    <nav class="navbar">
+      <a href="index.html" class="brand">🎪 布好玩玩偶</a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-btn">首頁</a>
+        <a href="bear.html" class="nav-btn active">小熊攤</a>
+        <a href="bunny.html" class="nav-btn">小兔攤</a>
+        <a href="dog.html" class="nav-btn">小狗攤</a>
+        <a href="cart.html" class="nav-btn cart-btn">
+          🛒 購物車 <span id="nav-cart-count" class="cart-badge">0</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-banner">
+      <h1>🧸 小熊布偶攤位</h1>
+      <p>點擊「選購」看看小熊掉落進購物車的可愛動畫吧！</p>
+    </div>
+
+    <!-- 商品貨架容器：由 JS 自動從 products.js 渲染 6 款商品 -->
+    <section id="shelf-container" class="shelf-grid"></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 布好玩玩偶 遊樂場限定小攤</p>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart-storage.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

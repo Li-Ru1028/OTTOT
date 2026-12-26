@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>購物車 - 布好玩玩偶</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="cart">
+  <header class="site-header">
+    <div class="awning"></div>
+    <nav class="navbar">
+      <a href="index.html" class="brand">🎪 布好玩玩偶</a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-btn">首頁</a>
+        <a href="bear.html" class="nav-btn">小熊攤</a>
+        <a href="bunny.html" class="nav-btn">小兔攤</a>
+        <a href="dog.html" class="nav-btn">小狗攤</a>
+        <a href="cart.html" class="nav-btn cart-btn active">
+          🛒 購物車 <span id="nav-cart-count" class="cart-badge">0</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-banner">
+      <h1>🛒 我的購物車</h1>
+      <p>在這裡取消購買的商品，會自動放回原本攤位的貨架上喔！</p>
+    </div>
+
+    <section class="cart-panel">
+      <div id="cart-list" class="cart-list"></div>
+
+      <div id="cart-summary" class="cart-summary" style="display: none;">
+        <div class="total-row">
+          <span>總金額：</span>
+          <strong id="cart-total-price">$0</strong>
+        </div>
+        <div class="cart-actions">
+          <button id="clear-cart-btn" class="btn-secondary">全部放回貨架</button>
+          <button id="checkout-btn" class="btn-primary">模擬結帳</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 布好玩玩偶 遊樂場限定小攤</p>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart-storage.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
